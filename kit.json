@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "zelda-wind-waker-gamecube-toolkit",
+  "name": "The Legend of Zelda: The Wind Waker Co-op Kit",
+  "system": "GameCube",
+  "edition": "USA v1.0",
+  "mode": "2-4 players sail and explore together",
+  "requirements": "The Legend of Zelda: The Wind Waker USA v1.0 ROM, GameCube emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/zelda-wind-waker-gamecube-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
